@@ -2,4 +2,4 @@
 ### Диаграммы файлов и вариантов использования - [`CLICK`](https://github.com/fpmi-tp2022/labrabota10t1-lotp/wiki/File-and-use-case-diagrams)
 ### Дополнительная спецификация - [`CLICK`](https://github.com/fpmi-tp2022/labrabota10t1-lotp/wiki/Additional-specification)
 ### Схема базы данных - [`CLICK`](https://github.com/fpmi-tp2022/labrabota10t1-lotp/wiki/Database-scheme)
-### Презентация проекта - [`CLICK`](https://github.com/fpmi-tp2022/CycJluku/wiki/project-presentation)
+### Презентация проекта - [`CLICK`](https://github.com/fpmi-tp2022/labrabota10t1-lotp/wiki/Project-presentation)
