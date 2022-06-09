@@ -1,1 +1,5 @@
-Lotp, 2022, BSU
+### Функциональные требования - [`CLICK!`](https://github.com/fpmi-tp2022/labrabota5t2-CycJluku/wiki/Functional-requirements)
+### Use Case приложения - [`CLICK!`](https://github.com/fpmi-tp2022/labrabota5t2-CycJluku/wiki/Use-case-diagramm)
+### Дополнительная спецификация - [`CLICK!`](https://github.com/fpmi-tp2022/labrabota5t2-CycJluku/wiki/Additional-specification)
+### Схема базы данных - [`CLICK!`](https://github.com/fpmi-tp2022/CycJluku/wiki/DB-scheme)
+### Презентация проекта - [`CLICK!`](https://github.com/fpmi-tp2022/CycJluku/wiki/project-presentation)
