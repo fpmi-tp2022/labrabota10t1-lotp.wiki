@@ -1,0 +1,1 @@
+MVC-приложение на языке swift под iOS, работа с СУБД sqlite 3.x, локализация с использованием localizable.strings, создание UI- и Unit-тестов.
