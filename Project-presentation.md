@@ -1,2 +1,2 @@
 ### Презентация проекта
-Ссылка на презентацию: [link](https://google.com)
+Ссылка на презентацию: [`click here`](https://google.com)
